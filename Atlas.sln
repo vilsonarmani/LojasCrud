@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas.Domain", "Atlas.Domain\Atlas.Domain.csproj", "{B4327F22-C14E-492A-9441-FAC192C6EFF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas.Contracts", "Atlas.Contracts\Atlas.Contracts.csproj", "{11164E9A-7A72-463B-9C2B-9D38669E317F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas.Application", "Atlas.Application\Atlas.Application.csproj", "{16C4EE9D-94AC-4487-9521-F1CBB9329BFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas.Infrastructure.SqlServer", "Atlas.Infrastructure.SqlServer\Atlas.Infrastructure.SqlServer.csproj", "{B7CCF482-C16B-4EB1-A320-4DB457E4804B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas.Desktop.WinForms", "Atlas.Desktop.WinForms\Atlas.Desktop.WinForms.csproj", "{39635EEB-1A53-437B-89E4-7A0DE5DB7D57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas.Tests", "Atlas.Tests\Atlas.Tests.csproj", "{44529B38-10A2-4794-87C3-D9D521E2C2CE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas.WebForms", "Atlas.WebForms\Atlas.WebForms.csproj", "{8709B9C7-AA4A-4CD1-90DC-062F9AA21F76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4327F22-C14E-492A-9441-FAC192C6EFF6}.Debug|x86.ActiveCfg = Debug|x86
+		{B4327F22-C14E-492A-9441-FAC192C6EFF6}.Debug|x86.Build.0 = Debug|x86
+		{B4327F22-C14E-492A-9441-FAC192C6EFF6}.Release|x86.ActiveCfg = Release|x86
+		{B4327F22-C14E-492A-9441-FAC192C6EFF6}.Release|x86.Build.0 = Release|x86
+		{11164E9A-7A72-463B-9C2B-9D38669E317F}.Debug|x86.ActiveCfg = Debug|x86
+		{11164E9A-7A72-463B-9C2B-9D38669E317F}.Debug|x86.Build.0 = Debug|x86
+		{11164E9A-7A72-463B-9C2B-9D38669E317F}.Release|x86.ActiveCfg = Release|x86
+		{11164E9A-7A72-463B-9C2B-9D38669E317F}.Release|x86.Build.0 = Release|x86
+		{16C4EE9D-94AC-4487-9521-F1CBB9329BFD}.Debug|x86.ActiveCfg = Debug|x86
+		{16C4EE9D-94AC-4487-9521-F1CBB9329BFD}.Debug|x86.Build.0 = Debug|x86
+		{16C4EE9D-94AC-4487-9521-F1CBB9329BFD}.Release|x86.ActiveCfg = Release|x86
+		{16C4EE9D-94AC-4487-9521-F1CBB9329BFD}.Release|x86.Build.0 = Release|x86
+		{B7CCF482-C16B-4EB1-A320-4DB457E4804B}.Debug|x86.ActiveCfg = Debug|x86
+		{B7CCF482-C16B-4EB1-A320-4DB457E4804B}.Debug|x86.Build.0 = Debug|x86
+		{B7CCF482-C16B-4EB1-A320-4DB457E4804B}.Release|x86.ActiveCfg = Release|x86
+		{B7CCF482-C16B-4EB1-A320-4DB457E4804B}.Release|x86.Build.0 = Release|x86
+		{39635EEB-1A53-437B-89E4-7A0DE5DB7D57}.Debug|x86.ActiveCfg = Debug|x86
+		{39635EEB-1A53-437B-89E4-7A0DE5DB7D57}.Debug|x86.Build.0 = Debug|x86
+		{39635EEB-1A53-437B-89E4-7A0DE5DB7D57}.Release|x86.ActiveCfg = Release|x86
+		{39635EEB-1A53-437B-89E4-7A0DE5DB7D57}.Release|x86.Build.0 = Release|x86
+		{44529B38-10A2-4794-87C3-D9D521E2C2CE}.Debug|x86.ActiveCfg = Debug|x86
+		{44529B38-10A2-4794-87C3-D9D521E2C2CE}.Debug|x86.Build.0 = Debug|x86
+		{44529B38-10A2-4794-87C3-D9D521E2C2CE}.Release|x86.ActiveCfg = Release|x86
+		{44529B38-10A2-4794-87C3-D9D521E2C2CE}.Release|x86.Build.0 = Release|x86
+		{8709B9C7-AA4A-4CD1-90DC-062F9AA21F76}.Debug|x86.ActiveCfg = Debug|x86
+		{8709B9C7-AA4A-4CD1-90DC-062F9AA21F76}.Debug|x86.Build.0 = Debug|x86
+		{8709B9C7-AA4A-4CD1-90DC-062F9AA21F76}.Release|x86.ActiveCfg = Release|x86
+		{8709B9C7-AA4A-4CD1-90DC-062F9AA21F76}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BC2FA281-1EBB-4AD3-A8B9-B0D2B8CCF88D}
+	EndGlobalSection
+EndGlobal
